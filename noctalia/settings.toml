@@ -4,6 +4,7 @@ high_contrast = false
 ui_scale = 1.0
 
 [audio]
+application_volume_sinks = []
 colorize_icons = false
 enable_notification_sounds = true
 enable_overdrive = false
@@ -125,7 +126,7 @@ width = 700
     [control_center.calendar]
     hide_past_events = false
     past_events_threshold_minutes = 30
-    show_events_card = true
+    show_events_card = false
     show_events_location = false
     show_week_numbers = false
 
@@ -217,7 +218,7 @@ rebooting = []
 session_locked = []
 session_unlocked = []
 shutting_down = []
-started = []
+started = [ "notify-send -a \"yamete kudasai\" \"archbtw\" \"Greetings Owner\"" ]
 theme_mode_changed = []
 wallpaper_changed = []
 wifi_disabled = []
@@ -436,6 +437,7 @@ enabled = []
     name = "community"
 
 [shell]
+app_icon_source = "desktop"
 avatar_path = ""
 button_borders = true
 card_borders = true
@@ -560,6 +562,7 @@ umbriel_overview_type_to_launch_enabled = false
     append_mode_suffix = true
     confirm_region = false
     copy_to_clipboard = true
+    delete_clears_clipboard = true
     directory = ""
     filename_pattern = ""
     format = "png"
@@ -700,7 +703,7 @@ community_palette = "Oxocarbon"
 custom_palette = ""
 mode = "dark"
 pure_black_dark = false
-shell_mode = "follow"
+shell_mode = "dark"
 source = "wallpaper"
 sync_color_scheme = true
 terminal_colors = "palette"

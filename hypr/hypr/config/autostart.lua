@@ -1,0 +1,8 @@
+hl.on("hyprland.start", function()
+	hl.exec_cmd("noctalia -d")
+	hl.exec_cmd("sleep 5; hyprctl reload")
+	hl.exec_cmd("sleep 3 && steam", { workspace = "special:sperma" })
+	hl.exec_cmd("Telegram & discord", { workspace = "special:zombie" })
+	--	hl.exec_cmd("waybar & hyprpaper & hypridle & swaync & hyprlauncher & ~/bin/randomwallpaper.sh")
+	hl.exec_cmd("systemctl --user start hyprpolkitagent")
+end)
